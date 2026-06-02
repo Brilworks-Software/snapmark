@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "SnapMark: Screenshot, Annotate & Share Instantly",
-  "short_name": "SnapMark",
+  "name": "ScreenShot-Z",
+  "short_name": "ScreenShot-Z",
   "version": "1.2.1",
   "default_locale": "en",
   "description": "Capture any area, full-page scrolling screenshots, and annotate with arrows, shapes, text & blur — instantly.",
@@ -25,7 +25,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "SnapMark — Screenshot & Annotate"
+    "default_title": "ScreenShot-Z"
   },
   "background": {
     "service_worker": "background/service-worker.js"
